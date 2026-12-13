@@ -24,3 +24,17 @@ ConsoleHost_history.txt
 
 # Exported Windows event logs can contain sensitive system/user data
 *.evtx
+
+# Virtual machine files and archives (never commit VMs, ISOs or exports)
+*.vmdk
+*.vmx
+*.vmxf
+*.vmsd
+*.vmss
+*.vmem
+*.nvram
+*.iso
+*.ova
+*.ovf
+*.zip
+*.7z
