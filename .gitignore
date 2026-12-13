@@ -1,0 +1,26 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Editors and temporary files
+.vscode/
+*.swp
+*.tmp
+*.temp
+~$*
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+*.kdbx
+
+# PowerShell history and local transcripts
+ConsoleHost_history.txt
+*.transcript.txt
+
+# Exported Windows event logs can contain sensitive system/user data
+*.evtx
